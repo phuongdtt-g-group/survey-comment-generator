@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Custom Database Setup Scripts & Data
+setup_db_and_seed.js
+test_rpc.js
+fix_rpc.js
+reset_db.js
+*.csv
